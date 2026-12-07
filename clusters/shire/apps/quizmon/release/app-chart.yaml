@@ -41,7 +41,7 @@ spec:
   values:
     releaseImage:
       repository: ghcr.io/itay-raveh/quizmon
-      digest: sha256:974d8a22fdedd9bb89fd4cf215da8ee26f6149ae152e95bdcfad423fbe8d8c11 # {"$imagepolicy": "flux-system:quizmon:digest"}
+      digest: sha256:10e1233df300aa973db03b70d1978c0ad7b45483633f351f8ab648f3f240cf3c # {"$imagepolicy": "flux-system:quizmon:digest"}
     runtimeConfig:
       workerName: quizmon
       origin: https://quizmon.raveh.dev
