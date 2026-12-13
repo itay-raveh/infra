@@ -9,7 +9,7 @@ terraform {
 
     cloudflare = {
       source  = "cloudflare/cloudflare"
-      version = "5.28.1"
+      version = "5.30.0"
     }
 
     talos = {
@@ -19,7 +19,7 @@ terraform {
 
     imager = {
       source  = "hcloud-talos/imager"
-      version = "1.0.26"
+      version = "1.0.27"
     }
 
     random = {
@@ -34,7 +34,7 @@ terraform {
 
     aws = {
       source  = "hashicorp/aws"
-      version = "6.73.0"
+      version = "6.75.0"
     }
 
     tailscale = {
