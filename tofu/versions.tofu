@@ -1,10 +1,10 @@
 terraform {
-  required_version = "1.13.2"
+  required_version = "1.13.9"
 
   required_providers {
     hcloud = {
       source  = "hetznercloud/hcloud"
-      version = "1.70.0"
+      version = "1.70.2"
     }
 
     cloudflare = {
@@ -34,12 +34,12 @@ terraform {
 
     aws = {
       source  = "hashicorp/aws"
-      version = "6.69.1"
+      version = "6.73.0"
     }
 
     tailscale = {
       source  = "tailscale/tailscale"
-      version = "0.29.2"
+      version = "0.30.0"
     }
 
     sentry = {
