@@ -397,43 +397,50 @@ url_api = "https://api.github.com/repos/fluxcd/flux-schema/releases/assets/84493
 provenance = "github-attestations"
 
 [[tools."github:home-operations/flate"]]
-version = "0.6.5"
+version = "0.8.3"
 backend = "github:home-operations/flate"
 
 [tools."github:home-operations/flate"."platforms.linux-arm64"]
-checksum = "sha256:7f514814890df4a095887943ae606be1a8af878606b7bd0575efe75402cd38dc"
-url = "https://github.com/home-operations/flate/releases/download/v0.6.5/flate_0.6.5_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/541337295"
+checksum = "sha256:da3ac2c90d18eda82d9c7277dac2e5e9ee5ebee07a5f6fad77dcd89e4d9ef8a9"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409787"
+provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.linux-arm64-musl"]
-checksum = "sha256:7f514814890df4a095887943ae606be1a8af878606b7bd0575efe75402cd38dc"
-url = "https://github.com/home-operations/flate/releases/download/v0.6.5/flate_0.6.5_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/541337295"
+checksum = "sha256:da3ac2c90d18eda82d9c7277dac2e5e9ee5ebee07a5f6fad77dcd89e4d9ef8a9"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409787"
+provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.linux-x64"]
-checksum = "sha256:37eb0cd91a6752340754375743aa616c263cd8367ce594abd42ee955e1ec0099"
-url = "https://github.com/home-operations/flate/releases/download/v0.6.5/flate_0.6.5_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/541337294"
+checksum = "sha256:b014584efef9ce2f6525f0c08ba5aaba6ee17310721b94ffe38d6c8bc44ef322"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409782"
+provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.linux-x64-musl"]
-checksum = "sha256:37eb0cd91a6752340754375743aa616c263cd8367ce594abd42ee955e1ec0099"
-url = "https://github.com/home-operations/flate/releases/download/v0.6.5/flate_0.6.5_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/541337294"
+checksum = "sha256:b014584efef9ce2f6525f0c08ba5aaba6ee17310721b94ffe38d6c8bc44ef322"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409782"
+provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.macos-arm64"]
-checksum = "sha256:76274be5ef8b016e80ea0abf7b6f612adc76a89f7613d2e7f7e3550af5b9e186"
-url = "https://github.com/home-operations/flate/releases/download/v0.6.5/flate_0.6.5_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/541337298"
+checksum = "sha256:8c38f9f2bc67671a2ea20411dd930ed662334315a2469bff7d385a75f0f47c13"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409786"
+provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.macos-x64"]
-checksum = "sha256:4b1dcefb4613b4c02f3374c8fc8d4082d42d893f4303daa16e24e37d58bccb78"
-url = "https://github.com/home-operations/flate/releases/download/v0.6.5/flate_0.6.5_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/541337300"
+checksum = "sha256:979d1659dc0bdbedd9309063e1f47301db110a523f1dab7b81c88164bdac8c45"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409784"
+provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.windows-x64"]
-checksum = "sha256:3fd13fa65907312ee77ebf96bb76554558cd8f63ab65c3026b643be2e7003118"
-url = "https://github.com/home-operations/flate/releases/download/v0.6.5/flate_0.6.5_windows_amd64.zip"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/541337344"
+checksum = "sha256:f7ad5e213074a006147842cdbd641e0b95fa337fefb1778267d69d77ae8900bc"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_windows_amd64.zip"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409951"
+provenance = "github-attestations"
 
 [[tools."github:minio/mc"]]
 version = "RELEASE.2025-08-13T08-35-41Z"
